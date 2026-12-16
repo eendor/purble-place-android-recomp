@@ -1,0 +1,25 @@
+# Keep private inputs, derived game code and binaries out of Git.
+input/
+resources/
+work/
+out/
+gen/
+release-staging/
+*.apk
+*.aab
+*.so
+*.exe
+*.dll
+*.mui
+*.bin
+*.id0
+*.id1
+*.i64
+*.o
+*.jks
+*.keystore
+*.pem
+*.key
+*.log
+.env
+__pycache__/
