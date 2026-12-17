@@ -2,7 +2,7 @@
 
 An unofficial Android port of the original Purble Place for Windows, built by statically recompiling the x86 game for ARM. The collection contains Purble Pairs, Comfy Cakes, and Purble Shop.
 
-[Download the Android APK](https://github.com/eendor/purble-place-android-recomp/releases/latest)
+[v1.0.1 sound update (source-only)](AUDIO.md)
 
 ## Playing on Android
 
@@ -16,4 +16,4 @@ The original engine's 30 Hz simulation is unchanged. The Android surface request
 
 This repository includes selected Android integration code for the activity, touchscreen/keyboard behavior, guest dialogs, image/text services, and Android policy handling, plus the native presentation-timing adapter. It is not the entire build tree and does not rebuild the APK on its own. Original game data, generated translated code, build outputs, and signing keys are not checked into Git. See [NOTICE.md](NOTICE.md) for attribution.
 
-The release is the same test-signed APK used for the phone QA handoff. It retains the original Android manifest version and package ID. This project is not affiliated with or endorsed by Microsoft.
+The v1.0.1 update contains no APK or original game content. This project is not affiliated with or endorsed by Microsoft.
